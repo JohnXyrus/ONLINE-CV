@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="en" class="h-full">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Frontend Developer Portfolio</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Sans+3:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+html, body { margin:0; height:100%; }
+* { box-sizing: border-box; }
+
+.cv-heading { font-family: 'Playfair Display', serif; }
+.cv-body { font-family: 'Source Sans 3', sans-serif; }
+
+.section-card {
+  background: #161926;
+  border-radius: 16px;
+  padding: 2rem;
+  transition: 0.3s;
+}
+.section-card:hover {
+  transform: translateY(-4px);
+}
+
+/* Certificates auto scroll */
+@keyframes autoScroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.auto-scroll {
+  display: flex;
+  gap: 16px;
+  width: max-content;
+  animation: autoScroll 25s linear infinite;
+}
+</style>
+</head>
+
+<body class="cv-body bg-[#0f1117] text-white">
+
+<!-- NAV -->
+<nav class="sticky top-0 bg-[#0f1117]/90 backdrop-blur border-b border-[#1e2130] z-50">
+  <div class="max-w-5xl mx-auto px-4 py-3 flex gap-2 overflow-x-auto">
+    <button class="nav-pill px-4 py-1.5 rounded-full bg-[#c9a84c] text-black" data-section="hero">About</button>
+    <button class="nav-pill px-4 py-1.5 rounded-full bg-[#1e2130]" data-section="projects">Projects</button>
+    <button class="nav-pill px-4 py-1.5 rounded-full bg-[#1e2130]" data-section="skills">Skills</button>
+    <button class="nav-pill px-4 py-1.5 rounded-full bg-[#1e2130]" data-section="certificates">Certificates</button>
+    <button class="nav-pill px-4 py-1.5 rounded-full bg-[#1e2130]" data-section="contact">Contact</button>
+  </div>
+</nav>
+
+<main class="max-w-5xl mx-auto px-4 py-8 space-y-10">
+
+<!-- HERO -->
+<section id="hero" class="section-card bg-gradient-to-br from-[#161926] to-[#1e2130]">
+<div class="flex flex-col md:flex-row items-center gap-8">
+
+<div class="w-28 h-28 rounded-2xl overflow-hidden border-2 border-[#c9a84c]">
+<img src="Profile.jpeg" class="w-full h-full object-cover">
+</div>
+
+<div>
+<h1 class="cv-heading text-4xl md:text-5xl font-bold">
+JOHN XYRUS BERSABAL
+</h1>
+
+<p class="text-[#c9a84c] mt-2">
+Frontend Developer • UI Designer
+</p>
+
+<p class="text-gray-400 mt-3 max-w-xl text-sm">
+I build responsive, modern, and user-friendly web interfaces using HTML, CSS, JavaScript, and Tailwind.
+</p>
+
+<div class="mt-5 flex gap-3">
+<a href="#contact" class="px-5 py-2 bg-[#c9a84c] text-black rounded-lg text-sm">Hire Me</a>
+<a href="#projects" class="px-5 py-2 border border-[#c9a84c] text-[#c9a84c] rounded-lg text-sm">Projects</a>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section-card">
+<h2 class="cv-heading text-2xl mb-6">Projects</h2>
+
+<div class="grid md:grid-cols-2 gap-6">
+
+<div class="bg-[#1e2130] p-5 rounded-xl hover:scale-105 transition">
+<h3 class="font-semibold text-lg">Portfolio Website</h3>
+<p class="text-sm text-gray-400 mt-2">
+Responsive personal portfolio using Tailwind CSS.
+</p>
+
+<div class="mt-3 flex gap-2 text-xs">
+<span class="bg-[#161926] px-2 py-1 rounded">HTML</span>
+<span class="bg-[#161926] px-2 py-1 rounded">Tailwind</span>
+<span class="bg-[#161926] px-2 py-1 rounded">JS</span>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section-card">
+<h2 class="cv-heading text-2xl mb-6">Skills</h2>
+
+<div class="space-y-4">
+
+<div>
+<div class="flex justify-between text-sm">
+<span>HTML/CSS</span><span>90%</span>
+</div>
+<div class="h-2 bg-[#1e2130] rounded mt-1">
+<div class="h-2 bg-[#c9a84c] rounded" style="width:90%"></div>
+</div>
+</div>
+
+<div>
+<div class="flex justify-between text-sm">
+<span>JavaScript</span><span>80%</span>
+</div>
+<div class="h-2 bg-[#1e2130] rounded mt-1">
+<div class="h-2 bg-[#c9a84c] rounded" style="width:80%"></div>
+</div>
+</div>
+
+<div>
+<div class="flex justify-between text-sm">
+<span>Canva / Design</span><span>85%</span>
+</div>
+<div class="h-2 bg-[#1e2130] rounded mt-1">
+<div class="h-2 bg-[#c9a84c] rounded" style="width:85%"></div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CERTIFICATES -->
+<section id="certificates" class="section-card">
+<h2 class="cv-heading text-2xl mb-6">Certificates</h2>
+
+<div class="overflow-hidden">
+<div class="auto-scroll">
+
+<!-- C# Card -->
+<div class="min-w-[250px] bg-[#1e2130] p-4 rounded-xl flex flex-col items-center hover:scale-105 transition-all">
+  <div class="w-full h-48 rounded-lg overflow-hidden mb-3 border-2 border-[#c9a84c]/30 hover:border-[#c9a84c]">
+    <img src="certs/csharp.png" alt="C# Essentials Certificate" class="w-full h-full object-cover">
+  </div>
+  <h3 class="text-sm font-medium mb-3 text-center">C# Essentials 1</h3>
+  <a href="C--_Essentials_1_certificate_johnxyrusbersabal-gmail-com_d996007b-f41c-4dfb-b606-9604b7d20096 (1).pdf" target="_blank" class="bg-[#c9a84c] text-black px-4 py-2 rounded-lg text-xs font-medium hover:scale-105 transition-all shadow-lg">View Certificate</a>
+</div>
+
+<!-- Cybersecurity Card -->
+<div class="min-w-[250px] bg-[#1e2130] p-4 rounded-xl flex flex-col items-center hover:scale-105 transition-all">
+  <div class="w-full h-48 rounded-lg overflow-hidden mb-3 border-2 border-[#c9a84c]/30 hover:border-[#c9a84c]">
+    <img src="certs/cybersecurity.png" alt="Introduction to Cybersecurity Certificate" class="w-full h-full object-cover">
+  </div>
+  <h3 class="text-sm font-medium mb-3 text-center">Introduction to Cybersecurity</h3>
+  <a href="Introduction_to_Cybersecurity_certificate_johnxyrusbersabal-gmail-com_079b2939-9853-49aa-b121-545bac9665ed.pdf" target="_blank" class="bg-[#c9a84c] text-black px-4 py-2 rounded-lg text-xs font-medium hover:scale-105 transition-all shadow-lg">View Certificate</a>
+</div>
+
+<!-- JavaScript Card -->
+<div class="min-w-[250px] bg-[#1e2130] p-4 rounded-xl flex flex-col items-center hover:scale-105 transition-all">
+  <div class="w-full h-48 rounded-lg overflow-hidden mb-3 border-2 border-[#c9a84c]/30 hover:border-[#c9a84c]">
+    <img src="certs/javascript.png" alt="JavaScript Essentials 1 Certificate" class="w-full h-full object-cover">
+  </div>
+  <h3 class="text-sm font-medium mb-3 text-center">JavaScript Essentials 1</h3>
+  <a href="JavaScript_Essentials_1_certificate_johnxyrusbersabal-gmail-com_01b22621-a601-4f3d-8e89-08b00f28b1a2.pdf" target="_blank" class="bg-[#c9a84c] text-black px-4 py-2 rounded-lg text-xs font-medium hover:scale-105 transition-all shadow-lg">View Certificate</a>
+</div>
+
+<!-- Python Card -->
+<div class="min-w-[250px] bg-[#1e2130] p-4 rounded-xl flex flex-col items-center hover:scale-105 transition-all">
+  <div class="w-full h-48 rounded-lg overflow-hidden mb-3 border-2 border-[#c9a84c]/30 hover:border-[#c9a84c]">
+    <img src="certs/python.png" alt="Python Essentials 2 Certificate" class="w-full h-full object-cover">
+  </div>
+  <h3 class="text-sm font-medium mb-3 text-center">Python Essentials 2</h3>
+  <a href="Python_Essentials_2_certificate_johnxyrusbersabal-gmail-com_437c8fdf-a9f8-447c-8591-d209e5eb907a.pdf" target="_blank" class="bg-[#c9a84c] text-black px-4 py-2 rounded-lg text-xs font-medium hover:scale-105 transition-all shadow-lg">View Certificate</a>
+</div>
+
+<!-- Duplicate for seamless loop -->
+<div class="min-w-[250px] bg-[#1e2130] p-4 rounded-xl flex flex-col items-center hover:scale-105 transition-all">
+  <div class="w-full h-48 rounded-lg overflow-hidden mb-3 border-2 border-[#c9a84c]/30 hover:border-[#c9a84c]">
+    <img src="certs/csharp.png" alt="C# Essentials Certificate" class="w-full h-full object-cover">
+  </div>
+  <h3 class="text-sm font-medium mb-3 text-center">C# Essentials 1</h3>
+  <a href="C--_Essentials_1_certificate_johnxyrusbersabal-gmail-com_d996007b-f41c-4dfb-b606-9604b7d20096 (1).pdf" target="_blank" class="bg-[#c9a84c] text-black px-4 py-2 rounded-lg text-xs font-medium hover:scale-105 transition-all shadow-lg">View Certificate</a>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section-card">
+<h2 class="cv-heading text-2xl mb-6">Contact</h2>
+
+<div class="grid md:grid-cols-3 gap-4">
+
+<div class="bg-[#1e2130] p-4 rounded-xl text-center">
+<p class="text-sm text-gray-400">Email</p>
+<p class="font-medium">johnxyrusbersabal@gmail.com</p>
+</div>
+
+<div class="bg-[#1e2130] p-4 rounded-xl text-center">
+<p class="text-sm text-gray-400">Phone</p>
+<p class="font-medium">+63 981 399 4154</p>
+</div>
+
+<div class="bg-[#1e2130] p-4 rounded-xl text-center">
+<p class="text-sm text-gray-400">Location</p>
+<p class="font-medium">Sorsogon City</p>
+</div>
+
+</div>
+</section>
+
+</main>
+
+<script>
+document.querySelectorAll(".nav-pill").forEach(btn=>{
+btn.addEventListener("click",()=>{
+document.getElementById(btn.dataset.section)
+.scrollIntoView({behavior:"smooth"});
+});
+});
+</script>
+
+</body>
+</html>
